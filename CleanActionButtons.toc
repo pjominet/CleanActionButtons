@@ -1,0 +1,7 @@
+## Interface: 100207
+## Title: Clean Action Buttons
+## Author: Patoo
+## Version: v11.2.7
+## Notes: Hides keybind lables, macro text and range-indicator dots on all action bars.
+## Category: Action Bars
+CleanActionButtons.lua
